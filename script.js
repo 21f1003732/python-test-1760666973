@@ -1,0 +1,1 @@
+// This file is intentionally left blank as no separate JavaScript is needed for this simple example.
